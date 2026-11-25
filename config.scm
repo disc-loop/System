@@ -30,6 +30,7 @@
              (gnu packages pascal)
              (gnu packages multiprecision)
              (gnu packages pdf)
+             (gnu packages readline)
              (gnu packages prolog)
              (gnu packages shells)
              (gnu packages smalltalk)
@@ -41,6 +42,7 @@
              (gnu packages vim)
              (gnu packages web)
              (gnu packages xdisorg)
+             (gnu packages vulkan)
              (gnu services guix)
              (nongnu packages game-client)
              (nongnu packages linux)
@@ -91,6 +93,7 @@
                             node
                             obsidian
                             python
+                            rlwrap
                             smalltalk
                             smlnj
                             steam-nvidia-580
@@ -149,6 +152,7 @@
                             strace
                             tcpdump
                             unzip
+                            vulkan-tools
                             wl-clipboard
                             zip) %base-packages))
 
