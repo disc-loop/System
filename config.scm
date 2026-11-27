@@ -13,28 +13,17 @@
              (gnu packages ebook)
              (gnu packages file)
              (gnu packages fonts)
-             (gnu packages forth)
-             (gnu packages gl)
-             (gnu packages golang)
-             (gnu packages guile)
              (gnu packages gdb)
              (gnu packages image-viewers)
              (gnu packages kde-graphics)
              (gnu packages kde-utils)
              (gnu packages kde-internet)
-             (gnu packages python)
              (gnu packages linux)
              (gnu packages libreoffice)
-             (gnu packages node)
-             (gnu packages package-management)
-             (gnu packages pascal)
              (gnu packages multiprecision)
+             (gnu packages package-management)
              (gnu packages pdf)
-             (gnu packages readline)
-             (gnu packages prolog)
              (gnu packages shells)
-             (gnu packages smalltalk)
-             (gnu packages sml)
              (gnu packages ssh)
              (gnu packages terminals)
              (gnu packages tmux)
@@ -75,27 +64,13 @@
                             font-google-noto-emoji
                             font-iosevka-term
                             fzf
-                            fpc
-                            gforth
                             ghostty
-                            gmp
-                            go
-                            gprolog
-                            guile-3.0
-                            jq
                             kcalc
                             kdeconnect
-                            ;; The failing build is a known issue:
-                            ;; https://codeberg.org/guix/guix/issues/12016
-                            ;; krita
+                            krita
                             libreoffice
                             neovim
-                            node
                             obsidian
-                            python
-                            rlwrap
-                            smalltalk
-                            smlnj
                             steam-nvidia-580
                             the-silver-searcher
                             tmux
@@ -144,6 +119,7 @@
                             gcc-toolchain
                             git
                             gnu-make
+                            gmp
                             gdb
                             htop
                             lm-sensors
