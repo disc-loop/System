@@ -20,6 +20,7 @@
              (gnu packages kde-internet)
              (gnu packages linux)
              (gnu packages libreoffice)
+             (gnu packages kde-multimedia)
              (gnu packages multiprecision)
              (gnu packages package-management)
              (gnu packages pdf)
@@ -55,9 +56,7 @@
   (home-environment
     (packages (append (list calibre
                             docker
-                            feh
-                            firefox
-                            flatpak
+                            elisa
                             font-google-noto-sans-cjk
                             font-adobe-source-han-sans
                             font-google-noto
@@ -65,9 +64,11 @@
                             font-iosevka-term
                             fzf
                             ghostty
+                            gwenview
                             kcalc
                             kdeconnect
                             krita
+                            ladybird
                             libreoffice
                             neovim
                             obsidian
