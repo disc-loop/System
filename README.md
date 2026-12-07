@@ -123,16 +123,8 @@ nameserver 1.1.1.1
 nameserver 8.8.8.8
 ```
 
-### Ghostty
-I had trouble getting KDE to locate Ghostty automatically, so I needed to add the program manually in the KDE Menu Editor like so:
-```
-Name: Ghostty
-Program: ghostty
-```
-Then set the icon.
-
-### Discord
-Since I pulled in Discord as a flatpak app, I needed to add the flatpak exports to the `XDG_DATA_DIRS` path so KDE could find it. To fix this, I appended the export dirs to my `.zprofile`, but a better way to do it would be to let Guix Home add those lines.
+### Flatpak
+I've encountered a few issues with flatpak apps unfortunately. The first is that KDE couldn't even find the apps I had installed. This was because I needed to add the flatpak exports to the `XDG_DATA_DIRS` path. Once I did that KDE was able to find my apps. The second issue had to do with the permissions a specific app had which meant the CJK fonts couldn't load. In the end I had to modify the flatpak settings in the `Application Permissions` KDE app so that the app had read access to `/home/tom/.guix-home/profile/share/fonts` and `/gnu/store`. The latter isn't great because it means the app gets permission to read the entire store, but I'm not sure what else to do since the specific store entry will change on update, thus breaking the link.
 
 ### Packages with Multiple Outputs
 Some packages export multiple outputs, e.g. `bind` has `"out"` and `"utils"`. To specify a particular output on the CLI, use this syntax:
