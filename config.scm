@@ -36,7 +36,6 @@
              (gnu services guix)
              (nongnu packages game-client)
              (nongnu packages linux)
-             (nongnu packages mozilla)
              (nongnu packages nvidia)
              (nongnu packages productivity)
              (nongnu packages video)
@@ -62,13 +61,13 @@
                             font-google-noto
                             font-google-noto-emoji
                             font-iosevka-term
+                            flatpak
                             fzf
                             ghostty
                             gwenview
                             kcalc
                             kdeconnect
                             krita
-                            ladybird
                             libreoffice
                             neovim
                             obsidian
